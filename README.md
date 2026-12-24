@@ -2,7 +2,7 @@
 
 **Kaleidoscope: Dream-Dyed End**　·　Minecraft Java 1.20.1　·　Forge 47.x　·　Java 17
 
-[下载 0.18.1 的模组 JAR](https://github.com/onreq/EndFlora/releases/download/v0.18.1/endflora-0.18.1-forge-1.20.1.jar)　·　[查看发行说明](https://github.com/onreq/EndFlora/releases/tag/v0.18.1)　·　[反馈问题](https://github.com/onreq/EndFlora/issues)
+[下载 0.18.1 的模组 JAR](https://github.com/onreq/EndFlora/raw/refs/heads/main/downloads/endflora-0.18.1-forge-1.20.1.jar)　·　[查看发行说明](https://github.com/onreq/EndFlora/releases/tag/v0.18.1)　·　[反馈问题](https://github.com/onreq/EndFlora/issues)
 
 ![虚珠松鼠鱼、珀根粉蒸肉和月绡双皮奶摆在末地餐桌上](images/cover.png)
 
@@ -49,7 +49,7 @@
 
 ## 文件核对
 
-模组 ID 为 `endflora`。本仓库提供成品下载、使用说明与实机截图。安装时请在 Releases 的 Assets 下选择以 `.jar` 结尾的文件。
+模组 ID 为 `endflora`。本仓库提供成品下载、使用说明与实机截图。点击页首的下载链接即可取得 JAR。若直链无法打开，可在[文件页](downloads/endflora-0.18.1-forge-1.20.1.jar)选择 **Download raw file**。
 
 **0.18.1 SHA-256**
 

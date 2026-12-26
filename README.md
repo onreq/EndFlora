@@ -58,3 +58,5 @@ ed64aa091c0a458215a6ce2e193bb4b508425fd2425765add43d39c20570e971
 ```
 
 模组许可标注为 All Rights Reserved。
+
+**MC百科经营账号**　[amber（UID 1242089）](https://center.mcmod.cn/1242089/)

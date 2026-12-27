@@ -1,8 +1,13 @@
 # 森罗物语：异星梦染
 
-**Kaleidoscope: Dream-Dyed End**　·　Minecraft Java 1.20.1　·　Forge 47.x　·　Java 17
+**Kaleidoscope: Dream-Dyed End**　·　Minecraft Java 版　·　0.18.1
 
-[下载 0.18.1 的模组 JAR](https://github.com/onreq/EndFlora/raw/refs/heads/main/downloads/endflora-0.18.1-forge-1.20.1.jar)　·　[查看发行说明](https://github.com/onreq/EndFlora/releases/tag/v0.18.1)　·　[反馈问题](https://github.com/onreq/EndFlora/issues)
+| 游戏版本 | 加载器 | Java | 下载 | 备用链接 |
+| --- | --- | --- | --- | --- |
+| 1.21.1 | NeoForge 21.1.170 及以上的 21.1.x | 21 | **[下载 1.21.1 NeoForge 版](https://github.com/onreq/EndFlora/raw/refs/heads/main/downloads/endflora-0.18.1-neoforge-1.21.1.jar)** | [文件页](downloads/endflora-0.18.1-neoforge-1.21.1.jar) |
+| 1.20.1 | Forge 47.x | 17 | **[下载 1.20.1 Forge 版](https://github.com/onreq/EndFlora/raw/refs/heads/main/downloads/endflora-0.18.1-forge-1.20.1.jar)** | [文件页](downloads/endflora-0.18.1-forge-1.20.1.jar) |
+
+[1.20.1 发行说明](https://github.com/onreq/EndFlora/releases/tag/v0.18.1)　·　[反馈问题](https://github.com/onreq/EndFlora/issues)
 
 ![虚珠松鼠鱼、珀根粉蒸肉和月绡双皮奶摆在末地餐桌上](images/cover.png)
 
@@ -12,7 +17,7 @@
 
 ## 安装与搭配
 
-把 `endflora-0.18.1-forge-1.20.1.jar` 放进实例的 `mods` 文件夹。同一实例只保留一份异星梦染。多人游戏请在客户端和服务端同步安装。测试环境使用 Forge 47.4.28。
+按实例的游戏版本和加载器选一个 JAR，放进该实例的 `mods` 文件夹。两个版本请分开安装。多人游戏请在客户端和服务端安装同一版本。厨房和酒馆也要选择对应的游戏版本与加载器。
 
 | 玩法 | 推荐安装 | 可以体验的内容 |
 | --- | --- | --- |
@@ -20,7 +25,9 @@
 | 酿酒与调酒 | 异星梦染 + 森罗物语：酒馆 1.2.0 | 六款瓶酒、一杯末地特调 |
 | 末地采集 | 单独安装异星梦染 | 六种可采收的植物与菌类、末地花草和草皮 |
 
-厨房和酒馆可以分别安装，也可以一起使用。已有存档请前往尚未探索的末地区块寻找新植被。
+厨房和酒馆可以分别安装，也可以一起使用。1.21.1 版已在 NeoForge 21.1.170 和 21.1.244 下测试，搭配过厨房 1.7.0、1.8.0 和酒馆 1.2.0。1.20.1 版使用 Forge 47.4.28 测试。
+
+已有存档请前往尚未探索的末地区块寻找新植被。
 
 ## 一块星壤，六面种植
 
@@ -49,9 +56,15 @@
 
 ## 文件核对
 
-模组 ID 为 `endflora`。本仓库提供成品下载、使用说明与实机截图。点击页首的下载链接即可取得 JAR。若直链无法打开，可在[文件页](downloads/endflora-0.18.1-forge-1.20.1.jar)选择 **Download raw file**。
+模组 ID 为 `endflora`。本仓库提供成品下载、使用说明与实机截图。点击页首的下载链接即可取得 JAR。若直链无法打开，可进入对应版本的文件页，选择 **Download raw file**。
 
-**0.18.1 SHA-256**
+**0.18.1 · NeoForge 1.21.1 · SHA-256**
+
+```text
+2c9b13dcb59c884d20bcdf0f78681d44216cc322d7a51eb158564f874dde1836
+```
+
+**0.18.1 · Forge 1.20.1 · SHA-256**
 
 ```text
 ed64aa091c0a458215a6ce2e193bb4b508425fd2425765add43d39c20570e971

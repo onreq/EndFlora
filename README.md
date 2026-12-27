@@ -4,10 +4,10 @@
 
 | 游戏版本 | 加载器 | Java | 下载 | 备用链接 |
 | --- | --- | --- | --- | --- |
-| 1.21.1 | NeoForge 21.1.170 及以上的 21.1.x | 21 | **[下载 1.21.1 NeoForge 版](https://github.com/onreq/EndFlora/raw/refs/heads/main/downloads/endflora-0.18.1-neoforge-1.21.1.jar)** | [文件页](downloads/endflora-0.18.1-neoforge-1.21.1.jar) |
+| 1.21.1 | NeoForge 21.1.170 及以上的 21.1.x | 21 | **[下载 1.21.1 NeoForge 版](https://github.com/onreq/EndFlora/releases/download/v0.18.1-neoforge-1.21.1/endflora-0.18.1-neoforge-1.21.1.jar)** | [文件页](downloads/endflora-0.18.1-neoforge-1.21.1.jar) |
 | 1.20.1 | Forge 47.x | 17 | **[下载 1.20.1 Forge 版](https://github.com/onreq/EndFlora/raw/refs/heads/main/downloads/endflora-0.18.1-forge-1.20.1.jar)** | [文件页](downloads/endflora-0.18.1-forge-1.20.1.jar) |
 
-[1.20.1 发行说明](https://github.com/onreq/EndFlora/releases/tag/v0.18.1)　·　[反馈问题](https://github.com/onreq/EndFlora/issues)
+[1.21.1 发行说明](https://github.com/onreq/EndFlora/releases/tag/v0.18.1-neoforge-1.21.1)　·　[1.20.1 发行说明](https://github.com/onreq/EndFlora/releases/tag/v0.18.1)　·　[反馈问题](https://github.com/onreq/EndFlora/issues)
 
 ![虚珠松鼠鱼、珀根粉蒸肉和月绡双皮奶摆在末地餐桌上](images/cover.png)
 
